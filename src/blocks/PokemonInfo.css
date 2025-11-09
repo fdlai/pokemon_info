@@ -1,0 +1,32 @@
+.pokemon-info__content {
+  display: flex;
+  justify-content: center;
+  flex-direction: row-reverse;
+}
+
+.pokemon-info__image {
+  max-width: 100%;
+}
+
+.pokemon-info__link {
+  text-decoration: none;
+  color: rgb(11, 11, 41);
+  cursor: pointer;
+}
+
+.pokemon-info__stat-container {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.pokemon-info__stat-title {
+  margin: 8px 0;
+}
+
+@media screen and (max-width: 682px) {
+  .pokemon-info__content {
+    flex-direction: column;
+    align-items: center;
+  }
+}

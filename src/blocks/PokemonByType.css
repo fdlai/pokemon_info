@@ -1,0 +1,30 @@
+.pokemon-by-type__title {
+  text-align: center;
+  margin: auto;
+  border-bottom: 3px solid black;
+  padding: 10px;
+  max-width: fit-content;
+}
+
+.pokemon-by-type__list {
+  padding: 0;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 20px;
+  justify-content: center;
+}
+
+.pokemon-card {
+  max-width: fit-content;
+  margin: auto;
+}
+
+.pokemon-card__link {
+  text-decoration: none;
+  color: rgb(21, 26, 21);
+  cursor: pointer;
+}
+
+.pokemon-card__name {
+  text-align: center;
+}

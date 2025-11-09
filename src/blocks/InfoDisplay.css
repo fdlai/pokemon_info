@@ -1,0 +1,24 @@
+.info {
+  padding: 0 20px;
+}
+
+.info__list-container {
+  display: flex;
+}
+
+.info__keys {
+  list-style-type: auto;
+}
+
+.info__values {
+  list-style-type: none;
+  padding: 0;
+}
+
+.info__list-item {
+  border: 1px solid black;
+  padding: 5px;
+}
+.info__list-item_type_values {
+  border-left: none;
+}

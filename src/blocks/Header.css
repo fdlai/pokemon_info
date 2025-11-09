@@ -1,0 +1,12 @@
+.header {
+  border-bottom: 3px solid rgba(137, 113, 113, 0.8);
+  padding: 15px;
+  margin-bottom: 30px;
+}
+
+.header__logo {
+  width: 40px;
+  background-color: transparent;
+  aspect-ratio: 1;
+  cursor: pointer;
+}
